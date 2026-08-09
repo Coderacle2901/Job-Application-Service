@@ -1,0 +1,1668 @@
+2026-03-14 04:53:14 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6h1m25s546ms687µs400ns).
+2026-03-14 04:54:42 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m27s917ms747µs200ns).
+2026-03-14 06:22:11 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Starting JobApplicationServiceApplication using Java 17.0.15 with PID 9860 (C:\Users\rapheal\Documents\cyberpurview projects\job-application-service\target\classes started by rapheal in C:\Users\rapheal\Documents\cyberpurview projects\job-application-service)
+2026-03-14 06:22:11 [restartedMain] DEBUG c.c.j.JobApplicationServiceApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-03-14 06:22:11 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-14 06:22:12 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-14 06:22:12 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-14 06:22:25 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-14 06:22:26 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 576 ms. Found 4 JPA repository interfaces.
+2026-03-14 06:22:32 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-14 06:22:32 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-14 06:22:32 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-14 06:22:33 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-14 06:22:33 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 20904 ms
+2026-03-14 06:22:35 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-14 06:22:36 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-03-14 06:22:37 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-14 06:22:42 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-14 06:22:43 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-14 06:22:53 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@9abb752
+2026-03-14 06:22:53 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-14 06:22:54 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@fbcc6f0) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@68d13b9)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@67879429) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6154a0d8)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@8b66144) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6648ab30)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@3d354d0c) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@79a36812)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@42a49a23) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@6116b86c)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@765cc46f) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@14ddd14e)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@724e2474) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@264f3789)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@36a0f093) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4c0d10a8)
+2026-03-14 06:22:54 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4fe3f0d9) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@104f65d3)
+2026-03-14 06:23:00 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-14 06:23:01 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table resumes 
+       modify column user_id varchar(255) not null
+2026-03-14 06:23:01 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 06:23:01 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table users 
+       modify column id varchar(36) not null
+2026-03-14 06:23:01 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 06:23:02 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 06:23:05 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-14 06:23:08 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-14 06:23:10 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-03-14 06:23:10 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-14 06:23:10 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Started JobApplicationServiceApplication in 67.998 seconds (process running for 77.231)
+2026-03-14 06:33:40 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-14 06:33:40 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-14 06:33:40 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-03-14 06:33:41 [http-nio-8080-exec-2] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:33:41 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:33:41 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:33:41 [http-nio-8080-exec-2] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:33:41 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: John Doe (johndoe@gmail.com)
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: johndoe@gmail.com
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 87 | CV: C:/resumes/john_doe_cv.pdf
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Jr. Software Developer (Java/Spring) at Freedom Technology Solutions Group (greenhouse)
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 06:33:42 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: 40f93469-bb92-43cd-b190-575923750c76 | status: PENDING
+2026-03-14 06:33:42 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Jr. Software Developer (Java/Spring) | platform: greenhouse
+2026-03-14 06:33:42 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: johndoe@gmail.com | job: Jr. Software Developer (Java/Spring)
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=John, lastName=Doe, address=New York, USA, phone=+1234567890, cvFilePath=C:/resumes/john_doe_cv.pdf, jobUrl=https://job-boards.greenhouse.io/freedomconsulting/jobs/4963779007, platform=greenhouse, email=johndoe@gmail.com}
+2026-03-14 06:33:42 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 06:33:45 [http-nio-8080-exec-2] ERROR c.c.j.a.s.a.AutomationService - Failed to reach Python automation service: 500 Internal Server Error on POST request for "http://127.0.0.1:8081/submit-application": "Internal Server Error"
+2026-03-14 06:33:45 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: FAILED | confirmation: null
+2026-03-14 06:33:45 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: FAILED
+2026-03-14 06:33:45 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: 40f93469-bb92-43cd-b190-575923750c76 | final status: FAILED
+2026-03-14 06:33:45 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 06:33:46 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 06:33:46 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 06:33:48 [http-nio-8080-exec-2] WARN  c.c.j.a.c.ApplicationController - Application failed - returning 206 PARTIAL CONTENT
+2026-03-14 06:49:58 [http-nio-8080-exec-4] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:49:58 [http-nio-8080-exec-4] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:49:58 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:49:58 [http-nio-8080-exec-4] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:49:58 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 06:49:58 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: John Doe (johndoe@gmail.com)
+2026-03-14 06:49:58 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: johndoe@gmail.com
+2026-03-14 06:49:58 [http-nio-8080-exec-4] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:49:58 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 87 | CV: C:/resumes/john_doe_cv.pdf
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Jr. Software Developer (Java/Spring) at Freedom Technology Solutions Group (greenhouse)
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 06:49:59 [http-nio-8080-exec-4] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: 80ac624d-f004-471e-8045-33cb69a8baf6 | status: PENDING
+2026-03-14 06:49:59 [http-nio-8080-exec-4] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Jr. Software Developer (Java/Spring) | platform: greenhouse
+2026-03-14 06:49:59 [http-nio-8080-exec-4] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: johndoe@gmail.com | job: Jr. Software Developer (Java/Spring)
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=John, lastName=Doe, address=New York, USA, phone=+1234567890, cvFilePath=C:/resumes/john_doe_cv.pdf, jobUrl=https://job-boards.greenhouse.io/freedomconsulting/jobs/4963779007, platform=greenhouse, email=johndoe@gmail.com}
+2026-03-14 06:49:59 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 06:50:00 [http-nio-8080-exec-4] ERROR c.c.j.a.s.a.AutomationService - Failed to reach Python automation service: 500 Internal Server Error on POST request for "http://127.0.0.1:8081/submit-application": "Internal Server Error"
+2026-03-14 06:50:00 [http-nio-8080-exec-4] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: FAILED | confirmation: null
+2026-03-14 06:50:00 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: FAILED
+2026-03-14 06:50:00 [http-nio-8080-exec-4] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: 80ac624d-f004-471e-8045-33cb69a8baf6 | final status: FAILED
+2026-03-14 06:50:00 [http-nio-8080-exec-4] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 06:50:00 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 06:50:00 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 06:50:02 [http-nio-8080-exec-4] WARN  c.c.j.a.c.ApplicationController - Application failed - returning 206 PARTIAL CONTENT
+2026-03-14 06:50:40 [http-nio-8080-exec-6] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:50:40 [http-nio-8080-exec-6] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: John Doe (johndoe@gmail.com)
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: johndoe@gmail.com
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 87 | CV: C:/resumes/john_doe_cv.pdf
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Jr. Software Developer (Java/Spring) at Freedom Technology Solutions Group (greenhouse)
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 06:50:40 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 06:50:40 [http-nio-8080-exec-6] WARN  c.c.j.a.s.a.ApplicationServiceImpl - Duplicate application detected - user: johndoe@gmail.com | job: Jr. Software Developer (Java/Spring)
+2026-03-14 06:50:40 [http-nio-8080-exec-6] WARN  c.c.j.e.h.GlobalExceptionHandler - Duplicate application attempt: User '53bea2a2-1d22-11f1-9663-a0481cc676d3' has already applied to job '25d182da-1d23-11f1-9663-a0481cc676d3'
+2026-03-14 06:50:41 [http-nio-8080-exec-6] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.cyberpurview.job_application_service.exception.custom.DuplicateApplicationException: User '53bea2a2-1d22-11f1-9663-a0481cc676d3' has already applied to job '25d182da-1d23-11f1-9663-a0481cc676d3']
+2026-03-14 06:57:59 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-14 06:57:59 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-14 06:58:00 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 06:58:00 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-14 06:58:00 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-14 06:58:33 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Starting JobApplicationServiceApplication using Java 17.0.15 with PID 8032 (C:\Users\rapheal\Documents\cyberpurview projects\job-application-service\target\classes started by rapheal in C:\Users\rapheal\Documents\cyberpurview projects\job-application-service)
+2026-03-14 06:58:33 [restartedMain] DEBUG c.c.j.JobApplicationServiceApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-03-14 06:58:33 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-14 06:58:33 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-14 06:58:33 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-14 06:58:40 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-14 06:58:40 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 373 ms. Found 4 JPA repository interfaces.
+2026-03-14 06:58:47 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-14 06:58:48 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-14 06:58:48 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-14 06:58:48 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-14 06:58:48 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 15053 ms
+2026-03-14 06:58:51 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-14 06:58:53 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-03-14 06:58:54 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-14 06:58:57 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-14 06:58:57 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-14 06:59:02 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@518a3554
+2026-03-14 06:59:02 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-14 06:59:03 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4fe3f0d9) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@104f65d3)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@21da3b21) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@576e7e2)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@55c3baad) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@3e493c3b)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4eba0be0) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@7c41ac22)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@349f67d5) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@43403d99)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5dbbcb1a) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@2cea4c33)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@630437b4) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@216a72b8)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@228a8e94) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5cffd522)
+2026-03-14 06:59:03 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@1e84e09e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@6c09ae44)
+2026-03-14 06:59:08 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-14 06:59:09 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table resumes 
+       modify column user_id varchar(255) not null
+2026-03-14 06:59:09 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 06:59:09 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table users 
+       modify column id varchar(36) not null
+2026-03-14 06:59:10 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 06:59:10 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 06:59:12 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-14 06:59:15 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-14 06:59:17 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-03-14 06:59:17 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-14 06:59:17 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Started JobApplicationServiceApplication in 47.902 seconds (process running for 53.318)
+2026-03-14 07:00:20 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-14 07:00:20 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-14 07:00:20 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-03-14 07:00:21 [http-nio-8080-exec-2] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:00:21 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:00:21 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:00:21 [http-nio-8080-exec-2] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:00:21 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 07:00:21 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: John Doe (johndoe@gmail.com)
+2026-03-14 07:00:21 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: johndoe@gmail.com
+2026-03-14 07:00:21 [http-nio-8080-exec-2] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 87 | CV: C:/resumes/john_doe_cv.pdf
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Jr. Software Developer (Java/Spring) at Freedom Technology Solutions Group (greenhouse)
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 07:00:22 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: 9e717beb-552d-4fcc-9d3f-64c40b8c52c8 | status: PENDING
+2026-03-14 07:00:22 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Jr. Software Developer (Java/Spring) | platform: greenhouse
+2026-03-14 07:00:22 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: johndoe@gmail.com | job: Jr. Software Developer (Java/Spring)
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=John, lastName=Doe, address=New York, USA, phone=+1234567890, cvFilePath=C:/resumes/john_doe_cv.pdf, jobUrl=https://job-boards.greenhouse.io/freedomconsulting/jobs/4963779007, platform=greenhouse, email=johndoe@gmail.com}
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 07:00:22 [http-nio-8080-exec-2] ERROR c.c.j.a.s.a.AutomationService - Failed to reach Python automation service: 500 Internal Server Error on POST request for "http://127.0.0.1:8081/submit-application": "Internal Server Error"
+2026-03-14 07:00:22 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: FAILED | confirmation: null
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: FAILED
+2026-03-14 07:00:22 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: 9e717beb-552d-4fcc-9d3f-64c40b8c52c8 | final status: FAILED
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 07:00:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 07:00:23 [http-nio-8080-exec-2] WARN  c.c.j.a.c.ApplicationController - Application failed - returning 206 PARTIAL CONTENT
+2026-03-14 07:06:36 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-14 07:06:36 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-14 07:06:36 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 07:06:36 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-14 07:06:36 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-14 07:15:13 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Starting JobApplicationServiceApplication using Java 17.0.15 with PID 5416 (C:\Users\rapheal\Documents\cyberpurview projects\job-application-service\target\classes started by rapheal in C:\Users\rapheal\Documents\cyberpurview projects\job-application-service)
+2026-03-14 07:15:13 [restartedMain] DEBUG c.c.j.JobApplicationServiceApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-03-14 07:15:13 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-14 07:15:13 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-14 07:15:13 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-14 07:15:21 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-14 07:15:22 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 502 ms. Found 4 JPA repository interfaces.
+2026-03-14 07:15:26 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-14 07:15:26 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-14 07:15:26 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-14 07:15:26 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-14 07:15:26 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 12526 ms
+2026-03-14 07:15:27 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-14 07:15:28 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-03-14 07:15:28 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-14 07:15:30 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-14 07:15:31 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-14 07:15:38 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@41235568
+2026-03-14 07:15:38 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-14 07:15:41 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@51fa4875) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@58066f74)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6c0e9b0a) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@3f2dbf82)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@3c97f1f2) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@570154db)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4fcf43fa) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1dcc342e)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1ed75e04) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@432d6689)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@76c83d85) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@a590a36)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@2e5a5207) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@6eb606b)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@31784126) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@73b2f585)
+2026-03-14 07:15:41 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@f844b9e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@52b19a3d)
+2026-03-14 07:16:00 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-14 07:16:01 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table resumes 
+       modify column user_id varchar(255) not null
+2026-03-14 07:16:02 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 07:16:02 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table users 
+       modify column id varchar(36) not null
+2026-03-14 07:16:02 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 07:16:02 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 07:16:10 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-14 07:16:17 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-14 07:16:21 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-03-14 07:16:21 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-14 07:16:21 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Started JobApplicationServiceApplication in 76.242 seconds (process running for 85.087)
+2026-03-14 07:16:53 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-14 07:16:53 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-14 07:16:53 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-03-14 07:16:53 [http-nio-8080-exec-1] DEBUG c.c.j.a.c.ApplicationController - Health check called
+2026-03-14 07:18:15 [http-nio-8080-exec-5] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:18:15 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:18:15 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:18:15 [http-nio-8080-exec-5] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:18:15 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 07:18:15 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: John Doe (johndoe@gmail.com)
+2026-03-14 07:18:15 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: johndoe@gmail.com
+2026-03-14 07:18:15 [http-nio-8080-exec-5] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:18:16 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 07:18:16 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 87 | CV: C:/resumes/john_doe_cv.pdf
+2026-03-14 07:18:16 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:18:16 [http-nio-8080-exec-5] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:18:16 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 07:18:16 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Jr. Software Developer (Java/Spring) at Freedom Technology Solutions Group (greenhouse)
+2026-03-14 07:18:16 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 07:18:17 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 07:18:17 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 07:18:17 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: 4498c5b6-0a11-4b21-986a-e6de9e8c6da7 | status: PENDING
+2026-03-14 07:18:17 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Jr. Software Developer (Java/Spring) | platform: greenhouse
+2026-03-14 07:18:17 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: johndoe@gmail.com | job: Jr. Software Developer (Java/Spring)
+2026-03-14 07:18:17 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=John, lastName=Doe, address=New York, USA, phone=+1234567890, cvFilePath=C:/resumes/john_doe_cv.pdf, jobUrl=https://job-boards.greenhouse.io/freedomconsulting/jobs/4963779007, platform=greenhouse, email=johndoe@gmail.com}
+2026-03-14 07:18:17 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 07:18:18 [http-nio-8080-exec-5] ERROR c.c.j.a.s.a.AutomationService - Failed to reach Python automation service: 500 Internal Server Error on POST request for "http://127.0.0.1:8081/submit-application": "Internal Server Error"
+2026-03-14 07:18:18 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: FAILED | confirmation: null
+2026-03-14 07:18:18 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: FAILED
+2026-03-14 07:18:18 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: 4498c5b6-0a11-4b21-986a-e6de9e8c6da7 | final status: FAILED
+2026-03-14 07:18:18 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 07:18:19 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 07:18:19 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 07:18:19 [http-nio-8080-exec-5] WARN  c.c.j.a.c.ApplicationController - Application failed - returning 206 PARTIAL CONTENT
+2026-03-14 07:21:04 [http-nio-8080-exec-8] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:21:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 53bea2a2-1d22-11f1-9663-a0481cc676d3 | jobId: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: John Doe (johndoe@gmail.com)
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: johndoe@gmail.com
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 53bea2a2-1d22-11f1-9663-a0481cc676d3
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 87 | CV: C:/resumes/john_doe_cv.pdf
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: 25d182da-1d23-11f1-9663-a0481cc676d3
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Jr. Software Developer (Java/Spring) at Freedom Technology Solutions Group (greenhouse)
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 07:21:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: db2e0b3f-868a-4730-92e4-151f3180d580 | status: PENDING
+2026-03-14 07:21:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Jr. Software Developer (Java/Spring) | platform: greenhouse
+2026-03-14 07:21:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: johndoe@gmail.com | job: Jr. Software Developer (Java/Spring)
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=John, lastName=Doe, address=New York, USA, phone=+1234567890, cvFilePath=C:/resumes/john_doe_cv.pdf, jobUrl=https://job-boards.greenhouse.io/freedomconsulting/jobs/4963779007, platform=greenhouse, email=johndoe@gmail.com}
+2026-03-14 07:21:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 07:23:39 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.AutomationService - Python service response: {status=SUBMITTED, confirmation=Application submitted for John Doe, error=null}
+2026-03-14 07:23:39 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.AutomationService - Application submitted. Confirmation: Application submitted for John Doe
+2026-03-14 07:23:39 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: SUBMITTED | confirmation: Application submitted for John Doe
+2026-03-14 07:23:39 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: SUBMITTED
+2026-03-14 07:23:39 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: db2e0b3f-868a-4730-92e4-151f3180d580 | final status: SUBMITTED
+2026-03-14 07:23:39 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 07:23:39 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 07:23:40 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 07:23:40 [http-nio-8080-exec-8] INFO  c.c.j.a.c.ApplicationController - Application successful - returning 200 OK
+2026-03-14 07:36:34 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-14 07:36:35 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-14 07:36:35 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 07:36:35 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-14 07:36:35 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-14 14:12:08 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Starting JobApplicationServiceApplication using Java 17.0.15 with PID 1524 (C:\Users\rapheal\Documents\cyberpurview projects\job-application-service\target\classes started by rapheal in C:\Users\rapheal\Documents\cyberpurview projects\job-application-service)
+2026-03-14 14:12:08 [restartedMain] DEBUG c.c.j.JobApplicationServiceApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-03-14 14:12:08 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-14 14:12:09 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-14 14:12:09 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-14 14:12:20 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-14 14:12:21 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 735 ms. Found 4 JPA repository interfaces.
+2026-03-14 14:12:25 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-14 14:12:26 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-14 14:12:26 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-14 14:12:26 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-14 14:12:26 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 17155 ms
+2026-03-14 14:12:27 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-14 14:12:27 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-03-14 14:12:27 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-14 14:12:29 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-14 14:12:29 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-14 14:12:32 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@68cc2158
+2026-03-14 14:12:32 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-14 14:12:34 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6accd61c) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6bf469d2)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@af9a17a) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@63caf0fb)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6f3aa6a8) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@2748e864)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@60fd7f86) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5404064a)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@6eb1e584) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@e5a3bfe)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@55074fc) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@7112144a)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@10ee4229) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4fb40e01)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@49c5749f) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@289489a9)
+2026-03-14 14:12:34 [restartedMain] DEBUG o.h.t.d.sql.spi.DdlTypeRegistry - addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4a096998) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@25a2b2de)
+2026-03-14 14:12:37 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-14 14:12:39 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table resumes 
+       modify column user_id varchar(255) not null
+2026-03-14 14:12:39 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table resumes 
+       modify column user_id varchar(255) not null" via JDBC [Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'user_id': used in a foreign key constraint 'fk_resume_user'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 14:12:39 [restartedMain] DEBUG org.hibernate.SQL - 
+    alter table users 
+       modify column id varchar(36) not null
+2026-03-14 14:12:39 [restartedMain] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table users 
+       modify column id varchar(36) not null" via JDBC [Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes']
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:334)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.cyberpurview.job_application_service.JobApplicationServiceApplication.main(JobApplicationServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.sql.SQLException: Cannot change column 'id': used in a foreign key constraint 'fk_resume_user' of table 'job_application_automation.resumes'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:839)
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:687)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 42 common frames omitted
+2026-03-14 14:12:40 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 14:12:56 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-14 14:13:00 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-14 14:13:02 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-03-14 14:13:02 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-14 14:13:02 [restartedMain] INFO  c.c.j.JobApplicationServiceApplication - Started JobApplicationServiceApplication in 61.026 seconds (process running for 83.209)
+2026-03-14 14:18:19 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-14 14:18:19 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-14 14:18:19 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-03-14 14:18:20 [http-nio-8080-exec-2] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: 'bede7f91-1f9e-11f1-9b4a-a0481cc676d3'
+2026-03-14 14:18:20 [http-nio-8080-exec-2] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: 'bede7f91-1f9e-11f1-9b4a-a0481cc676d3'
+2026-03-14 14:18:20 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:18:20 [http-nio-8080-exec-2] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:18:20 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 14:18:20 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: Marcus Webb (marcuswebb@gmail.com)
+2026-03-14 14:18:20 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: marcuswebb@gmail.com
+2026-03-14 14:18:20 [http-nio-8080-exec-2] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:18:21 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 14:18:21 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 89 | CV: C:/resumes/marcus_webb_cv.pdf
+2026-03-14 14:18:21 [http-nio-8080-exec-2] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: 'bede7f91-1f9e-11f1-9b4a-a0481cc676d3'
+2026-03-14 14:18:21 [http-nio-8080-exec-2] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: 'bede7f91-1f9e-11f1-9b4a-a0481cc676d3'
+2026-03-14 14:18:21 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 14:18:21 [http-nio-8080-exec-2] WARN  c.c.j.job.services.JobServiceImpl - Job not found with id: 'bede7f91-1f9e-11f1-9b4a-a0481cc676d3'
+2026-03-14 14:18:21 [http-nio-8080-exec-2] ERROR c.c.j.e.h.GlobalExceptionHandler - Resource not found: Job not found with id: ''bede7f91-1f9e-11f1-9b4a-a0481cc676d3''
+2026-03-14 14:18:21 [http-nio-8080-exec-2] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.cyberpurview.job_application_service.exception.custom.ResourceNotFoundException: Job not found with id: ''bede7f91-1f9e-11f1-9b4a-a0481cc676d3'']
+2026-03-14 14:19:14 [http-nio-8080-exec-3] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:19:14 [http-nio-8080-exec-3] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: Marcus Webb (marcuswebb@gmail.com)
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: marcuswebb@gmail.com
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 89 | CV: C:/resumes/marcus_webb_cv.pdf
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Backend Engineer - Java at Easyship (greenhouse)
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 14:19:14 [http-nio-8080-exec-3] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: ba67ebee-b33b-4cbb-b286-2649675c22e0 | status: PENDING
+2026-03-14 14:19:14 [http-nio-8080-exec-3] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Backend Engineer - Java | platform: greenhouse
+2026-03-14 14:19:14 [http-nio-8080-exec-3] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: marcuswebb@gmail.com | job: Backend Engineer - Java
+2026-03-14 14:19:14 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=Marcus, lastName=Webb, address=Austin, TX USA, phone=+1987654321, cvFilePath=C:/resumes/marcus_webb_cv.pdf, jobUrl=https://job-boards.greenhouse.io/easyship/jobs/4609487006, platform=greenhouse, email=marcuswebb@gmail.com}
+2026-03-14 14:19:15 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 14:22:07 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.AutomationService - Python service response: {status=FAILED, confirmation=null, error=Timeout: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://job-boards.greenhouse.io/easyship/jobs/4609487006", waiting until "networkidle"
+}
+2026-03-14 14:22:07 [http-nio-8080-exec-3] WARN  c.c.j.a.s.a.AutomationService - Application failed. Reason: Timeout: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://job-boards.greenhouse.io/easyship/jobs/4609487006", waiting until "networkidle"
+
+2026-03-14 14:22:07 [http-nio-8080-exec-3] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: FAILED | confirmation: null
+2026-03-14 14:22:07 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: FAILED
+2026-03-14 14:22:07 [http-nio-8080-exec-3] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: ba67ebee-b33b-4cbb-b286-2649675c22e0 | final status: FAILED
+2026-03-14 14:22:07 [http-nio-8080-exec-3] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 14:22:07 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 14:22:07 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 14:22:08 [http-nio-8080-exec-3] WARN  c.c.j.a.c.ApplicationController - Application failed - returning 206 PARTIAL CONTENT
+2026-03-14 14:23:50 [http-nio-8080-exec-5] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:23:50 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: Marcus Webb (marcuswebb@gmail.com)
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: marcuswebb@gmail.com
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 89 | CV: C:/resumes/marcus_webb_cv.pdf
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Backend Engineer - Java at Easyship (greenhouse)
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 14:23:50 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: 3ae466a2-8f03-4613-843b-4ecf8664cf6f | status: PENDING
+2026-03-14 14:23:50 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Backend Engineer - Java | platform: greenhouse
+2026-03-14 14:23:50 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: marcuswebb@gmail.com | job: Backend Engineer - Java
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=Marcus, lastName=Webb, address=Austin, TX USA, phone=+1987654321, cvFilePath=C:/resumes/marcus_webb_cv.pdf, jobUrl=https://job-boards.greenhouse.io/easyship/jobs/4609487006, platform=greenhouse, email=marcuswebb@gmail.com}
+2026-03-14 14:23:50 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 14:24:38 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.AutomationService - Python service response: {status=FAILED, confirmation=null, error=Timeout: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://job-boards.greenhouse.io/easyship/jobs/4609487006", waiting until "networkidle"
+}
+2026-03-14 14:24:38 [http-nio-8080-exec-5] WARN  c.c.j.a.s.a.AutomationService - Application failed. Reason: Timeout: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://job-boards.greenhouse.io/easyship/jobs/4609487006", waiting until "networkidle"
+
+2026-03-14 14:24:38 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: FAILED | confirmation: null
+2026-03-14 14:24:38 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: FAILED
+2026-03-14 14:24:38 [http-nio-8080-exec-5] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: 3ae466a2-8f03-4613-843b-4ecf8664cf6f | final status: FAILED
+2026-03-14 14:24:38 [http-nio-8080-exec-5] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 14:24:38 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 14:24:38 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 14:24:38 [http-nio-8080-exec-5] WARN  c.c.j.a.c.ApplicationController - Application failed - returning 206 PARTIAL CONTENT
+2026-03-14 14:25:04 [http-nio-8080-exec-8] INFO  c.c.j.a.c.ApplicationController - Received apply request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:25:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Processing application request - userId: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3 | jobId: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 1: Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.user.services.UserServiceImpl - Fetching user with id: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.location,
+        u1_0.phone 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - User found: Marcus Webb (marcuswebb@gmail.com)
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 2: Fetching active resume for user: marcuswebb@gmail.com
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.r.services.ResumeServiceImpl - Fetching active resume with CV for user: 6b3685f1-1f6f-11f1-9b4a-a0481cc676d3
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        r1_0.id,
+        r1_0.ats_score,
+        r1_0.created_at,
+        r1_0.cv_file_path,
+        r1_0.education,
+        r1_0.experience,
+        r1_0.is_active,
+        r1_0.skills,
+        r1_0.summary,
+        r1_0.user_id 
+    from
+        resumes r1_0 
+    where
+        r1_0.user_id=? 
+        and r1_0.is_active=1 
+        and r1_0.cv_file_path is not null
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Resume found - ATS score: 89 | CV: C:/resumes/marcus_webb_cv.pdf
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 3: Fetching job with id: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.job.services.JobServiceImpl - Fetching job with id: bede7f91-1f9e-11f1-9b4a-a0481cc676d3
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        j1_0.id,
+        j1_0.company,
+        j1_0.created_at,
+        j1_0.job_url,
+        j1_0.location,
+        j1_0.platform,
+        j1_0.title 
+    from
+        jobs j1_0 
+    where
+        j1_0.id=?
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Job found: Backend Engineer - Java at Easyship (greenhouse)
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 4: Checking for duplicate application
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        ja1_0.id 
+    from
+        job_applications ja1_0 
+    left join
+        users u1_0 
+            on u1_0.id=ja1_0.user_id 
+    left join
+        jobs j1_0 
+            on j1_0.id=ja1_0.job_id 
+    where
+        u1_0.id=? 
+        and j1_0.id=? 
+    limit
+        ?
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 5: Saving application as PENDING
+2026-03-14 14:25:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application saved with id: 8caf1cfe-e1a4-4f15-89e6-a148fc9e6dee | status: PENDING
+2026-03-14 14:25:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Step 6: Triggering automation for job: Backend Engineer - Java | platform: greenhouse
+2026-03-14 14:25:04 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.AutomationService - Calling Python automation service for user: marcuswebb@gmail.com | job: Backend Engineer - Java
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.AutomationService - Automation request payload: {headless=false, firstName=Marcus, lastName=Webb, address=Austin, TX USA, phone=+1987654321, cvFilePath=C:/resumes/marcus_webb_cv.pdf, jobUrl=https://job-boards.greenhouse.io/easyship/jobs/4609487006, platform=greenhouse, email=marcuswebb@gmail.com}
+2026-03-14 14:25:04 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.AutomationService - Calling Python service at: http://127.0.0.1:8081/submit-application
+2026-03-14 14:26:27 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.AutomationService - Python service response: {status=SUBMITTED, confirmation=Application submitted for Marcus Webb, error=null}
+2026-03-14 14:26:27 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.AutomationService - Application submitted. Confirmation: Application submitted for Marcus Webb
+2026-03-14 14:26:27 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Automation result - status: SUBMITTED | confirmation: Application submitted for Marcus Webb
+2026-03-14 14:26:27 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 7: Updating application status to: SUBMITTED
+2026-03-14 14:26:27 [http-nio-8080-exec-8] INFO  c.c.j.a.s.a.ApplicationServiceImpl - Application updated - id: 8caf1cfe-e1a4-4f15-89e6-a148fc9e6dee | final status: SUBMITTED
+2026-03-14 14:26:27 [http-nio-8080-exec-8] DEBUG c.c.j.a.s.a.ApplicationServiceImpl - Step 8: Building response
+2026-03-14 14:26:27 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        job_applications
+        (applied_at, confirmation_number, created_at, error_message, job_id, platform, resume_id, status, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-14 14:26:27 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    update
+        job_applications 
+    set
+        applied_at=?,
+        confirmation_number=?,
+        error_message=?,
+        job_id=?,
+        platform=?,
+        resume_id=?,
+        status=?,
+        user_id=? 
+    where
+        id=?
+2026-03-14 14:26:27 [http-nio-8080-exec-8] INFO  c.c.j.a.c.ApplicationController - Application successful - returning 200 OK

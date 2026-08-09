@@ -1,0 +1,48 @@
+spring:
+  application:
+    name: job-application-service
+
+  # Database Configuration
+  datasource:
+    url: jdbc:mysql://localhost:3306/job_application_automation
+    username: root
+    password: Rapheal1999!
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      connection-timeout: 20000
+      maximum-pool-size: 10
+      minimum-idle: 5
+
+  # JPA / Hibernate Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+# Server Configuration
+server:
+  port: 8080
+
+# Automation Configuration
+# This is the path where your Python script will live
+# Python Automation Configuration
+automation:
+  python:
+    service-url: http://127.0.0.1:8081
+    timeout-seconds: 120
+    headless: false
+
+# Logging Configuration
+logging:
+  level:
+    com.cyberpurview: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql: TRACE
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/job-application-service.log
